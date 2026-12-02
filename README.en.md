@@ -15,11 +15,11 @@
 
 ## About
 
-Java software engineer in training (full stack) and **Computer Science** student. I build **Java APIs with Spring Boot**, **responsive React interfaces** and automate tests in **Python**. I am currently a Software Engineering apprentice at **Cielo**, working on automation and software quality.
+**Computer Science** student focused on Java software engineering and full-stack development. I build **Java APIs with Spring Boot**, **responsive React interfaces**, and automate tests in **Python**. I am currently a Software Engineering apprentice at **Cielo**, working on test automation and software quality.
 
-In the Interest Calculator I use `BigDecimal` instead of `double` and decide where to round: only in the final result, with 2 decimals (HALF_UP). I think about the whole system: how back end and front end connect, how the screen adapts to a phone and what happens when something fails. I use AI as an engineer, not as a shortcut: I define the structure and the rules, then I review and test what it writes.
+In my Interest Calculator project, I use `BigDecimal` instead of `double` and define where rounding happens: only in the final result, to two decimal places using `HALF_UP`. I consider the system as a whole: how the backend and frontend integrate, how the interface adapts to mobile devices, and what happens when something fails. I use AI as an engineering tool, not as a shortcut: I define the structure and rules, then review and test its output.
 
-I am in training and I grow with every project, now on the job too, at Cielo. I learn by building, getting it wrong, fixing it and measuring.
+I am continuously developing my skills through each project and applying what I learn in a professional environment. I learn by building, identifying issues, fixing them, and evaluating the results.
 
 ## Projects
 
