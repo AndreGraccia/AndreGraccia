@@ -15,11 +15,11 @@
 
 ## Sobre
 
-Engenheiro de software Java em formação (full stack) e estudante de **Ciência da Computação**. Construo **APIs em Java com Spring Boot**, **interfaces responsivas em React** e automatizo testes em **Python**. Hoje sou aprendiz de Engenharia de Software na **Cielo**, em automação e qualidade de software.
+Estudante de **Ciência da Computação**, com foco em engenharia de software Java e desenvolvimento full stack. Construo **APIs em Java com Spring Boot**, **interfaces responsivas em React** e automatizo testes em **Python**. Atualmente, sou aprendiz de Engenharia de Software na **Cielo**, atuando com automação e qualidade de software.
 
-Na Calculadora de Juros uso `BigDecimal` em vez de `double` e decido onde arredondar: só no resultado final, com 2 casas (HALF_UP). Penso o sistema inteiro: como o back e o front se conectam, como a tela se adapta ao celular e o que acontece quando algo falha. Uso IA como engenheiro, não como atalho: defino a estrutura e as regras, depois reviso e testo o que ela escreve.
+Na Calculadora de Juros, uso `BigDecimal` em vez de `double` e defino onde arredondar: somente no resultado final, com duas casas decimais e arredondamento `HALF_UP`. Penso no sistema como um todo: como o backend e o frontend se integram, como a interface se adapta a dispositivos móveis e o que acontece quando algo falha. Uso IA como engenheiro, não como atalho: defino a estrutura e as regras e, depois, reviso e testo o que ela produz.
 
-Estou em formação e evoluo a cada projeto, hoje também na prática, na Cielo. Aprendo construindo, errando, corrigindo e medindo.
+Estou em formação e evoluo a cada projeto, aplicando esse conhecimento também no ambiente profissional. Aprendo construindo, identificando erros, corrigindo-os e avaliando os resultados.
 
 ## Projetos
 
